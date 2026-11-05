@@ -7,7 +7,7 @@
 -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=2600&pause=700&color=00EAFF&center=true&vCenter=true&multiline=true&repeat=true&width=1000&height=120&lines=PERSON+F;FLLC+%7C+NASA+%7C+IT" />
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=24&pause=1000&center=true&vCenter=true&width=900&lines=FLLC+%7C+World+Monitoring+%7C+Software+Engineering;Defensive+Security+%7C+Systems+%7C+Education" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=24&pause=1000&center=true&vCenter=true&width=900&lines=FLLC+%7C+World+Monitor+%7C+Software;Defense+Security+%7C+Testing+%7C+Education" />
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,30,50,255&height=3&section=footer" width="100%" />
 </p>
 
