@@ -27,61 +27,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,30,50,255&height=3&section=footer" width="100%" />
 
-## 🛰️ Operator File
 
-<div align="center">
-<table>
-<tr>
-<td>
-
-<pre>
-╔══════════════════════════════════════════════════════════╗
-║ OPERATOR: PERSON F                                       ║
-║ Cyber  · Software · Systems                              ║
-║ Cyber Security IT                                        ║
-╠══════════════════════════════════════════════════════════╣
-║ STATUS: [ ACTIVE  ]                                      ║
-╚══════════════════════════════════════════════════════════╝
-</pre>
-
-</td>
-<td>
-
-<pre>
-╔═════════════════════════════════════════╗
-║ CODE EXPERIENCE:                        ║
-║ Python | C++ | TypeScript | JavaScript  ║
-║ Go | Bash | HTML5 | CSS3 | SQL          ║
-╠═════════════════════════════════════════╣
-║ CYBER & SOC:                            ║
-║ CrowdStrike | Tanium | Splunk | SIEM    ║
-║ Kali | Wireshark | Nmap | Burp | IAM    ║
-║ NIST/CIS | Vuln Mgmt | Incident Resp.   ║
-╠═════════════════════════════════════════╣
-║ CLOUD & EMBEDDED:                       ║
-║ AWS | Azure | Cloudflare | CI/CD        ║
-║ Arduino | KiCad/PCB | AutoCAD/Modeling  ║
-╠═════════════════════════════════════════╣
-║ OSINT:                                  ║
-║ Shodan | Censys | Nmap | Wireshark | RF ║
-║ Source validation | Geospatial research ║
-╚═════════════════════════════════════════╝
-</pre>
-
-</td>
-</tr>
-</table>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,30,50,255&height=3&section=footer" width="100%" />
-
-## 🧰 What I Build
+## 🧰 Builds
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🛰️ Near-Space Telemetry — NASA ASCEND**
+**🛰️ Near-Space Research — NASA ASCEND**
 PCB design, Arduino sensor firmware, and more software for high-altitude
 balloon missions under the Arizona Space Grant. Embedded data pipelines and
 simulation tooling.
@@ -89,9 +42,9 @@ simulation tooling.
 </td>
 <td width="50%" valign="top">
 
-**🛡️ Enterprise IT — 100k+ Endpoints**
-CrowdStrike, Tanium, Cloudflare, IAM. Vulnerability scanning, asset visibility,
-and NIST/CIS-aligned monitoring and incident workflows.
+**🛡️ Cybersecurity & IT — 100k+ Monitored Endpoints**
+Windows infrastructure, Active Directory, identity and access management, network troubleshooting, and system administration.
+Python automation, SQL, web applications, data validation, technical documentation, and reproducible workflows.
 
 </td>
 </tr>
@@ -107,7 +60,7 @@ and NIST/CIS-aligned monitoring and incident workflows.
 
 ## 🌐 FLLC Platform
 
-FLLC connects public-source world monitoring, current reporting, defensive security, field operations, engineering, and education. Every live panel labels its source, freshness, and coverage limits.
+IT/Cybersecurity Services & Solutions, open-source world monitoring, aviation/maritime/satellite views, and cyber briefings.
 
 <p align="center">
 <a href="https://github.com/Personfu/FurulieLLC"><img src="https://img.shields.io/badge/Source-FurulieLLC-00eaff?style=for-the-badge&logo=github&logoColor=white&labelColor=050816" /></a>
@@ -173,7 +126,7 @@ FLLC connects public-source world monitoring, current reporting, defensive secur
 
 ## 🎮 CyberWorld MMORPG
 
-**CyberWorld** is a cybersecurity MMORPG — the FLLC project for immersive threat
+**CyberWorld** is a cybersecurity MMORPG — immersive threat
 simulation, OSINT discovery, and education.
 
 <p align="center">
