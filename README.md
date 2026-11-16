@@ -42,7 +42,7 @@ simulation tooling.
 </td>
 <td width="50%" valign="top">
 
-**🛡️ Cybersecurity & IT — 100k+ Monitored Endpoints**
+**🛡️ Cybersecurity & IT 100k+ Active Endpoints**
 Windows infrastructure, Active Directory, identity and access management, network troubleshooting, and system administration.
 Python automation, SQL, web applications, data validation, technical documentation, and reproducible workflows.
 
