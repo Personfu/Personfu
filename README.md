@@ -1,140 +1,34 @@
-<!--
-  ┌─ //transmission// ──────────────────────────────────────┐
-  │  the eyes are watching. the equation is almost complete.│
-  │  the churches are forming, people are stealing.         │
-  │  novus ordo · mmxxvi · 0x4551475250                     │
-  └─────────────────────────────────────────────────────────┘
--->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=2600&pause=700&color=00EAFF&center=true&vCenter=true&multiline=true&repeat=true&width=1000&height=120&lines=PERSON+F;FLLC+%7C+NASA+%7C+IT" />
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=24&pause=1000&center=true&vCenter=true&width=900&lines=FLLC+%7C+World+Monitor+%7C+Software;Defense+Security+%7C+Testing+%7C+Education" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,30,50,255&height=3&section=footer" width="100%" />
-</p>
+# Preston Furulie
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Personfu&label=profile%20views&color=00d4ff&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/Personfu?label=followers&style=flat-square&color=ff00ff" />
-  <img src="https://img.shields.io/github/stars/Personfu?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=8a2be2" />
-</p>
+**Systems administration · Defensive cybersecurity · Engineering**
 
-<p align="center">
-<a href="https://fllc.net"><img src="https://img.shields.io/badge/Website-fllc.net-00eaff?style=for-the-badge&logo=icloud&logoColor=white" /></a>
-<a href="https://tryhackme.com/p/Personf"><img src="https://img.shields.io/badge/TryHackMe-Real%20Experience-ff00ff?style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
-<a href="https://www.comptia.org/en-us/certifications/#all"><img src="https://img.shields.io/badge/CompTIA+-Certified-0078D4?style=for-the-badge&logo=comptia&logoColor=white" /></a>
-<a href="https://dl.dod.cyber.mil/wp-content/uploads/trn/online/disa-cac-2026/cac-2026-web%20Public/pages/disacac01_01.html"><img src="https://img.shields.io/badge/DoD-Cyber%20Aware-8b5cf6?style=for-the-badge&logo=shield&logoColor=white" /></a>
-<a href="https://www.pcnasaascend.com/"><img src="https://img.shields.io/badge/NASA-ASCEND-0b0014?style=for-the-badge&logo=nasa&logoColor=white" /></a>
-</p>
+I work on Windows systems, identity and access, and IT support in Arizona. I founded Furulie LLC to publish cybersecurity research and build tools that make public data easier to inspect. My projects also span SQL, automation, and flight imagery.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,30,50,255&height=3&section=footer" width="100%" />
+[PersonFu: websites & automation](https://personfu.com/) · [FLLC: cybersecurity & research](https://www.fllc.net/about) · [LinkedIn](https://www.linkedin.com/in/preston-furulie/)
 
+## Selected work
 
-## 🧰 Builds
+| Project | What you can see |
+| --- | --- |
+| [WorldView](https://www.fllc.net/) | Furulie LLC’s interactive map for public-source monitoring. |
+| [Phoenix College ASCEND](https://www.pcnasaascend.com/team) | The Arizona Space Grant team project. My contributions include atmospheric profiling, flight video, and the website. |
+| [Engineering notebook](https://github.com/Personfu/engineering) | Engineering projects and their supporting documentation. |
+| [CyberEngineering](https://github.com/Personfu/CyberEngineering) | An interactive learning atlas with hardware models and research exercises. |
 
-<table>
-<tr>
-<td width="50%" valign="top">
+For website and automation services, start at [PersonFu](https://personfu.com/). For security services and research, visit [FLLC](https://www.fllc.net/about).
 
-**🛰️ Near-Space Research — NASA ASCEND**
-PCB design, Arduino sensor firmware, and more software for high-altitude
-balloon missions under the Arizona Space Grant. Embedded data pipelines and
-simulation tooling.
+---
 
-</td>
-<td width="50%" valign="top">
+## CyberWorld and terminal games
 
-**🛡️ Cybersecurity & IT 100k+ Active Endpoints**
-Windows infrastructure, Active Directory, identity and access management, network troubleshooting, and system administration.
-Python automation, SQL, web applications, data validation, technical documentation, and reproducible workflows.
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://fllc.net"><img src="https://img.shields.io/badge/FLLC.NET-Platform-00eaff?style=for-the-badge&logo=icloud&logoColor=00eaff&labelColor=050816" /></a>
-<a href="https://personfu.github.io/GovINT"><img src="https://img.shields.io/badge/GovINT-Live_Dashboard-ff00ff?style=for-the-badge&logo=databricks&logoColor=ff00ff&labelColor=050816" /></a>
-<a href="https://personfu.github.io"><img src="https://img.shields.io/badge/CyberWorld-Game_Hub-8b5cf6?style=for-the-badge&logo=hackthebox&logoColor=8b5cf6&labelColor=050816" /></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,30,50,255&height=3&section=footer" width="100%" />
-
-## 🌐 FLLC Platform
-
-IT/Cybersecurity Services & Solutions, open-source world monitoring, aviation/maritime/satellite views, and cyber briefings.
-
-<p align="center">
-<a href="https://github.com/Personfu/FurulieLLC"><img src="https://img.shields.io/badge/Source-FurulieLLC-00eaff?style=for-the-badge&logo=github&logoColor=white&labelColor=050816" /></a>
-<a href="https://fllc.net/status"><img src="https://img.shields.io/badge/System-Status-45e896?style=for-the-badge&logo=vercel&logoColor=white&labelColor=050816" /></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,30,50,255&height=3&section=footer" width="100%" />
-
-
-<p align="center">
-<img src="https://img.shields.io/badge/Red_Team-Offensive_Security-ff3333?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=050816" />
-<img src="https://img.shields.io/badge/Blue_Team-Defensive_SOC-00aaff?style=for-the-badge&logo=cylance&logoColor=white&labelColor=050816" />
-<img src="https://img.shields.io/badge/Purple_Team-Detection_Eng-8b5cf6?style=for-the-badge&logo=spectrum&logoColor=white&labelColor=050816" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,30,50,255&height=3&section=footer" width="100%" />
-
-## 👽 Live Activity
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2200&pause=900&color=00EAFF&center=true&vCenter=true&width=900&lines=%5BACTIVE%5D+Bug+Bounty+Squasher;%5BACTIVE%5D+Threat+Detection+%26+Response+Systems;%5BACTIVE%5D+Enterprise+SOC+Operations;%5BACTIVE%5D+Authorized+Security+Validation+%26+Remediation;%5BACTIVE%5D+Bug+Bounties%2C+CTF%2C+and+Hackathons" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,30,50,255&height=3&section=footer" width="100%" />
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Personfu&show_icons=true&hide_border=true&title_color=00eaff&icon_color=ff00ff&text_color=c9d1d9&bg_color=050816" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Personfu&layout=compact&hide_border=true&title_color=00eaff&text_color=c9d1d9&bg_color=050816" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Personfu&hide_border=true&background=050816&stroke=00eaff&ring=ff00ff&fire=ff00ff&currStreakLabel=00eaff" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,30,50,255&height=3&section=footer" width="100%" />
-
-## 📡 Contribution History
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Personfu&theme=github_dark&bg_color=050816&title_color=00eaff&text_color=c9d1d9&icon_color=ff00ff&chart_color=8b5cf6"
-    width="100%"
-    alt="PersonFu GitHub contribution history"
-  />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,30,50,255&height=3&section=footer" width="100%" />
-
-
-📅 Year in Code
-
-<img
-  src="https://ghchart.rshah.org/00eaff/Personfu"
-  width="100%"
-  alt="PersonFu rolling year GitHub contribution calendar"
-/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,30,50,255&height=3&section=footer" width="100%" />
-
-## 🎮 CyberWorld MMORPG
-
-**CyberWorld** is a cybersecurity MMORPG — immersive threat
-simulation, OSINT discovery, and education.
+CyberWorld is an interactive cybersecurity learning project. These games use fictional environments.
 
 <p align="center">
 <a href="https://personfu.github.io/"><img src="https://img.shields.io/badge/PLAY-CyberWorld_MMORPG-00e8ff?style=for-the-badge&logo=steam&labelColor=050a0f" /></a>
 </p>
 
 
-## 🎮
+### Play in your terminal
 
 
 | Game | Theme | Controls | Engine |
@@ -143,7 +37,7 @@ simulation, OSINT discovery, and education.
 | 🛰️ **THREAT HUNT** | sweep a subnet for planted APT implants | `space` scan · `f` flag · `q` quit | [`games/minesweeper.py`](games/minesweeper.py) |
 
 
-### 🛰️ and tower defense.
+### Tower-defense animation
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Personfu/Personfu/main/assets/tower-defense.svg" width="100%" alt="Animated cyberpunk tower-defense simulation" />
@@ -155,7 +49,7 @@ simulation, OSINT discovery, and education.
 
 ### 🛰️ THREAT HUNT — Play in Your Browser
 
-> Click a host to **scan** it. Numbers count adjacent compromised hosts. Find every clean host without detonating an implant. No clone, no install — every click opens an issue a bot plays for you.
+> Click a tile to **scan** a fictional host. Numbers count adjacent compromised hosts. Find every clean host without detonating an implant. No clone, no install — every click opens an issue a bot plays for you.
 
 🟡 **HUNTING** — implants suspected: `6` · hosts scanned: `10`
 
@@ -178,21 +72,9 @@ git clone https://github.com/Personfu/Personfu
 cd Personfu
 python3 -m games          # launches the arcade
 
-## 📞 Connect
+## Contact
 
-<p align="center">
-<a href="https://fllc.net"><img src="https://img.shields.io/badge/Website-fllc.net-FF00FF?style=for-the-badge&logo=About.me&logoColor=FF00FF&labelColor=000000" /></a>
-<a href="mailto:support@fllc.net"><img src="https://img.shields.io/badge/Email-support@fllc.net-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" /></a>
-<a href="https://fllc.net/blog"><img src="https://img.shields.io/badge/FLLC-Blog-00eaff?style=for-the-badge&logo=rss&logoColor=00eaff&labelColor=000000" /></a>
-</p>
-
-<div align="center">
-
-### ✝ 👁️⚠️👁️ ✝
-
-<sub> &nbsp;<code>0x455147525x</code> </sub>
-
-<!-- The eye -->
+[LinkedIn](https://www.linkedin.com/in/preston-furulie/) · [FLLC support](mailto:support@fllc.net) · [FLLC research blog](https://www.fllc.net/blog)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Personfu/Personfu/output/github-contribution-grid-snake-dark.svg">
