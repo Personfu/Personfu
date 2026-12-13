@@ -10,8 +10,8 @@ I work on Windows systems, identity and access, and IT support in Arizona. I fou
 
 | Project | What you can see |
 | --- | --- |
-| [WorldView](https://www.fllc.net/) | Furulie LLC’s interactive map for public-source monitoring. |
-| [Phoenix College ASCEND](https://www.pcnasaascend.com/team) | The Arizona Space Grant team project. My contributions include atmospheric profiling, flight video, and the website. |
+| [WorldView](https://fllc.net/) | Furulie LLC’s interactive map for public-source monitoring. |
+| [Phoenix College NASA ASCEND](https://www.pcnasaascend.com/team) | The Arizona Space Grant team project. My contributions include atmospheric profiling, flight video, and the website. |
 | [Engineering notebook](https://github.com/Personfu/engineering) | Engineering projects and their supporting documentation. |
 | [CyberEngineering](https://github.com/Personfu/CyberEngineering) | An interactive learning atlas with hardware models and research exercises. |
 
@@ -75,6 +75,10 @@ python3 -m games          # launches the arcade
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/preston-furulie/) · [FLLC support](mailto:support@fllc.net) · [FLLC research blog](https://www.fllc.net/blog)
+
+## GitHub Stats
+
+[See my public contributions on GitHub](https://github.com/Personfu?tab=overview#contribution-graph).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Personfu/Personfu/output/github-contribution-grid-snake-dark.svg">
